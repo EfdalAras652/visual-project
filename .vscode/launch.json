@@ -1,0 +1,13 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Hastane Randevu",
+      "type": "clr",
+      "request": "launch",
+      "preLaunchTask": "build",
+      "program": "${workspaceFolder}/WindowsFormsApp2/bin/Debug/WindowsFormsApp2.exe",
+      "cwd": "${workspaceFolder}/WindowsFormsApp2/bin/Debug"
+    }
+  ]
+}
